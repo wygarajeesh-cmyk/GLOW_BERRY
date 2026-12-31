@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #fcf7f8;
+  --color-pastel-blush: #f6e9ed;
+  --color-pastel-petal: #f2e0e6;
+  --color-pastel-sage: #eff4f1;
+  --color-pastel-cream: #faf3ec;
+  --color-rose-accent: #7e4b5b;
+  --color-rose-accent-dark: #673b49;
+  --color-rose-line: #e8d8de;
+  --color-ink: #3b3135;
+  --color-ink-muted: #66585e;
+  --color-ink-subtle: #796a70;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rose-accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Soft pastel drawer scrollbar */
+.gb-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.gb-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.gb-scroll::-webkit-scrollbar-thumb {
+  background: #dec8cf;
+  border-radius: 999px;
+}

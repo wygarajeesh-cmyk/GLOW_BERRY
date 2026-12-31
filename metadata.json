@@ -1,0 +1,6 @@
+{
+  "name": "GLOW BERRY",
+  "description": "Luxury beauty, skincare, and cosmetics storefront crafted for everyday simplicity and natural radiance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
